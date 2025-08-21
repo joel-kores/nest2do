@@ -1,0 +1,98 @@
+{
+  // Enable auto-fix on save for ESLint and formatting
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit",
+    "source.organizeImports": "explicit"
+  },
+
+  // Set default formatter to Prettier
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+
+  // Enable format on save
+  "editor.formatOnSave": true,
+
+  // Enable format on paste (optional)
+  "editor.formatOnPaste": false,
+
+  // Enable format on type (optional, can be distracting)
+  "editor.formatOnType": false,
+
+  // Auto fix ESLint problems on save
+  "eslint.validate": [
+    "javascript",
+    "javascriptreact",
+    "typescript",
+    "typescriptreact"
+  ],
+
+  // Run ESLint on save for TypeScript files
+  "eslint.options": {
+    "extensions": [".ts", ".tsx", ".js", ".jsx"]
+  },
+
+  // Use project's ESLint and Prettier configs
+  "eslint.useFlatConfig": false,
+  "eslint.workingDirectories": [{"mode": "auto"}],
+
+  // Prettier settings
+  "prettier.requireConfig": true,
+  "prettier.useEditorConfig": true,
+
+  // TypeScript specific settings
+  "typescript.preferences.importModuleSpecifier": "relative",
+  "typescript.suggest.autoImports": true,
+  "typescript.updateImportsOnFileMove.enabled": "always",
+
+  // File associations
+  "files.associations": {
+    "*.json": "jsonc"
+  },
+
+  // Exclude files from search
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/dist": true,
+    "**/coverage": true,
+    "**/.nyc_output": true
+  },
+
+  // File watching excludes
+  "files.watcherExclude": {
+    "**/node_modules/**": true,
+    "**/dist/**": true,
+    "**/.git/**": true
+  },
+
+  // Auto close tags for HTML/XML
+  "html.autoClosingTags": true,
+
+  // JSON schema associations
+  "json.schemaDownload.enable": true,
+
+  // Terminal settings
+  "terminal.integrated.scrollback": 10000,
+  "terminal.integrated.fontSize": 14,
+
+  // Workspace settings
+  "files.exclude": {
+    "**/.git": true,
+    "**/.svn": true,
+    "**/.hg": true,
+    "**/CVS": true,
+    "**/.DS_Store": true,
+    "**/Thumbs.db": true,
+    "**/.nestjs": true
+  },
+
+  // Optional: Bracket pair colorization
+  "editor.bracketPairColorization.enabled": true,
+  "editor.guides.bracketPairs": true,
+
+  // Optional: Word wrap
+  "editor.wordWrap": "off",
+
+  // Optional: Tab size (should match your Prettier config)
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.detectIndentation": false
+}
